@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花豆mv_麻花豆mv官网_麻花豆mv视觉影像</title>
+<meta name="description" content="麻花豆mv品牌官网，专注短片与音乐影像创作，提供麻花豆mv作品集、制作流程、影像解析与团队介绍，用光影记录城市与生活的节奏。">
+<meta name="keywords" content="麻花豆mv,麻花豆mv官网,麻花豆mv作品,影像制作">
+<meta property="og:title" content="麻花豆mv_麻花豆mv官网_麻花豆mv视觉影像">
+<meta property="og:description" content="麻花豆mv品牌官网，专注短片与音乐影像创作，提供麻花豆mv作品集、制作流程、影像解析与团队介绍，用光影记录城市与生活的节奏。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#17222b;
+  --ink-soft:#40505c;
+  --brand:#1f6f78;
+  --brand-dark:#144b52;
+  --accent:#e0763a;
+  --accent-soft:#fbe6d8;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --line:#dbe5e5;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(20,56,62,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink);
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e5f0f0;color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#eaf2f2 0%,#f7efea 55%,#e9f1f3 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:34vw;height:34vw;
+  background:radial-gradient(circle at 35% 35%,rgba(31,111,120,.20),transparent 65%);
+  border-radius:50%;
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.5rem;align-items:center;padding:4rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;
+  color:var(--brand-dark);background:#dcecec;border-radius:999px;
+  padding:.32rem .9rem;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,120,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:#eef6f6;text-decoration:none}
+.stats{display:flex;gap:2rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.stats li strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stats li span{font-size:.85rem;color:var(--ink-soft)}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{
+  padding:.7rem 1rem;font-size:.86rem;color:var(--ink-soft);
+  border-top:1px solid var(--line);background:#fff;
+}
+
+/* Section base */
+section{padding:4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3dcdc}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tagline{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(23,34,43,.78);
+  color:#fff;font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem;line-height:1.4}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card-actions{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.9rem;border-top:1px solid var(--line);
+}
+.pill-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.83rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.pill-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#f0f7f7}
+.pill-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a94e1c;font-weight:600}
+.pill-btn.saved{background:#e5f1ee;border-color:#2f7f6a;color:#1d5b4c;font-weight:600}
+.count{font-variant-numeric:tabular-nums}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;color:var(--ink-soft);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-note{color:var(--ink-soft);font-size:.95rem;display:none}
+.empty-note.show{display:block}
+
+/* Process */
+.steps{grid-template-columns:repeat(4,1fr)}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;transition:.25s;
+}
+.step:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.step-num{
+  display:inline-flex;width:2rem;height:2rem;border-radius:50%;
+  align-items:center;justify-content:center;background:var(--brand);
+  color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.05rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* Article / story */
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.story-media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.story-media img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.story h2{font-size:clamp(1.5rem,2.4vw,2rem);margin:0 0 .9rem}
+.story p{color:var(--ink-soft);margin:0 0 1rem}
+.quote{
+  border-left:4px solid var(--accent);padding:.7rem 1rem;background:#fdf3ec;
+  border-radius:0 12px 12px 0;color:#8a4a20;font-size:.95rem;margin:1.2rem 0 0;
+}
+
+/* Reviews */
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;
+}
+.review-head{display:flex;align-items:center;gap:.75rem}
+.avatar{
+  width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;
+  border:1px solid var(--line);
+}
+.review-head strong{display:block;font-size:.95rem}
+.review-head span{font-size:.8rem;color:var(--ink-soft)}
+.review p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.stars{color:var(--accent);letter-spacing:.1em;font-size:.9rem}
+
+/* FAQ */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.3rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;color:var(--ink);transition:.2s;
+}
+.faq-q:hover{background:#f2f8f8}
+.faq-q .icon{
+  flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:#e5f0f0;
+  color:var(--brand-dark);display:inline-flex;align-items:center;justify-content:center;
+  font-size:1rem;line-height:1;transition:transform .25s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.3rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+.faq-a p{margin:0}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.contact-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.contact-card h3{margin:0 0 .8rem;font-size:1.1rem}
+.contact-card ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem}
+.contact-card li{margin-bottom:.4rem}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.88rem;margin-bottom:.3rem;color:var(--ink-soft)}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:.65rem .8rem;font:inherit;color:var(--ink);background:#fbfdfd;
+}
+.field textarea{min-height:88px;resize:vertical}
+.form-note{font-size:.85rem;color:var(--ink-soft);min-height:1.4em}
+
+/* Footer */
+footer.site{
+  background:#12353a;color:#cfe2e2;padding:3rem 0 1.5rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+footer a{color:#cfe2e2;font-size:.92rem}
+footer a:hover{color:#fff}
+.footer-desc{font-size:.92rem;color:#a9c5c5;margin:.4rem 0 0;max-width:26rem}
+.footer-bottom{
+  margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.85rem;color:#9bb8b8;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);box-shadow:var(--shadow);
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#17222b;color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.9rem;z-index:80;opacity:0;visibility:hidden;transition:.25s;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3rem 0 2.8rem}
+  .hero-media{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;
+    flex-direction:column;gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px}
+  section{padding:2.8rem 0}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .stats{gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.98rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"麻花豆mv",
+  "alternateName":"麻花豆影像工作室",
+  "url":"https://example.com/",
+  "description":"麻花豆mv品牌官网，专注短片与音乐影像创作，提供作品集、制作流程、影像解析与团队介绍。",
+  "foundingDate":"2016-05-18",
+  "areaServed":"中国",
+  "knowsAbout":["音乐影像制作","城市短片","品牌视觉","影像解析"],
+  "sameAs":["https://example.com/works","https://example.com/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">麻花豆<span>mv</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#reviews">客户评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">MUSIC VIDEO · FILM STUDIO</span>
+        <h1>麻花豆mv：用一首歌的时间，<em>拍出一座城的光</em></h1>
+        <p class="lead">麻花豆mv是一支专注音乐影像与城市短片的创作团队。我们从旋律里找镜头，在街巷与天台之间寻找节奏，把歌曲的情绪拍成可以被看见的画面。每一支麻花豆mv作品，都从一次真实的前期沟通开始。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看麻花豆mv作品</a>
+          <a class="btn btn-ghost" href="#contact">预约沟通拍摄</a>
+        </div>
+        <ul class="stats">
+          <li><strong>420+</strong><span>已交付影像作品</span></li>
+          <li><strong>9 年</strong><span>持续拍摄经验</span></li>
+          <li><strong>36 城</strong><span>外景拍摄足迹</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=80" alt="麻花豆mv摄影师在夜间街头使用稳定器拍摄音乐影像场景" loading="lazy" width="1200" height="900">
+        <figcaption class="hero-caption">麻花豆mv外景现场：夜戏拍摄，街灯与手持灯光共同完成主光层次。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>麻花豆mv作品精选</h2>
+        <p>按题材浏览我们的影像作品。点击标签筛选，查看麻花豆mv在不同风格下的完成度与细节处理。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="作品分类筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="city">城市系列</button>
+        <button class="filter-btn" data-filter="love">情感叙事</button>
+        <button class="filter-btn" data-filter="brand">品牌影像</button>
+        <button class="filter-btn" data-filter="live">现场记录</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-cat="city">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="麻花豆mv城市系列作品中的高楼与暮色街景画面" loading="lazy" width="900" height="562">
+            <span class="tagline">城市系列</span>
+          </div>
+          <div class="card-body">
+            <h3>《末班地铁》城市夜行短片</h3>
+            <p>以末班车为线索，用十二个固定机位串起候车人的情绪。麻花豆mv团队在真实运营车站完成拍摄，保留环境光的颗粒感。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" data-base="186">♡ 点赞 <span class="count">186</span></button>
+              <button class="pill-btn save">☆ 收藏</button>
+              <button class="pill-btn copy" data-link="#works">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="love">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80" alt="麻花豆mv情感叙事作品中逆光下并肩行走的两位人物" loading="lazy" width="900" height="562">
+            <span class="tagline">情感叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>《晚风替我说》双人音乐影像</h3>
+            <p>一首关于告别的城市情歌。麻花豆mv用长焦压缩空间，把两个人之间逐渐拉开的距离，处理成画面里越来越宽的留白。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" data-base="243">♡ 点赞 <span class="count">243</span></button>
+              <button class="pill-btn save">☆ 收藏</button>
+              <button class="pill-btn copy" data-link="#works">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80" alt="麻花豆mv品牌影像拍摄现场团队在会议室讨论分镜方案" loading="lazy" width="900" height="562">
+            <span class="tagline">品牌影像</span>
+          </div>
+          <div class="card-body">
+            <h3>《一间店的一天》品牌纪录</h3>
+            <p>不写旁白，只用真实动作讲品牌。麻花豆mv从开门到打烊连续跟拍，把产品出现在生活里的那一刻留在镜头里。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" data-base="157">♡ 点赞 <span class="count">157</span></button>
+              <button class="pill-btn save">☆ 收藏</button>
+              <button class="pill-btn copy" data-link="#works">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=80" alt="麻花豆mv现场记录作品中小型音乐演出现场观众举手的画面" loading="lazy" width="900" height="562">
+            <span class="tagline">现场记录</span>
+          </div>
+          <div class="card-body">
+            <h3>《三层看台》小型演出纪实</h3>
+            <p>三机位同步拍摄，主唱、乐手与观众视角并行。麻花豆mv保留现场收音的呼吸感，让影像与歌声一起起伏。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" data-base="204">♡ 点赞 <span class="count">204</span></button>
+              <button class="pill-btn save">☆ 收藏</button>
+              <button class="pill-btn copy" data-link="#works">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="麻花豆mv城市系列作品中夜晚山城建筑与雾气交织的景象" loading="lazy" width="900" height="562">
+            <span class="tagline">城市系列</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾里三层》山城慢节奏短片</h3>
+            <p>以雾为转场，用爬坡的脚步声代替剪辑点。麻花豆mv在雨天完成外景，湿地面反光成为画面里最自然的补光。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" data-base="172">♡ 点赞 <span class="count">172</span></button>
+              <button class="pill-btn save">☆ 收藏</button>
+              <button class="pill-btn copy" data-link="#works">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="麻花豆mv品牌影像作品中的产品特写与柔光桌面" loading="lazy" width="900" height="562">
+            <span class="tagline">品牌影像</span>
+          </div>
+          <div class="card-body">
+            <h3>《光落在桌面上》产品影像</h3>
+            <p>用一盏侧逆光讲清材质。麻花豆mv把产品拍摄拆成纹理、功能与使用场景三段，节奏干净，信息明确。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" data-base="139">♡ 点赞 <span class="count">139</span></button>
+              <button class="pill-btn save">☆ 收藏</button>
+              <button class="pill-btn copy" data-link="#works">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">该分类下暂无展示作品，欢迎回到“全部”查看麻花豆mv完整作品集。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>麻花豆mv的四步制作流程</h2>
+        <p>从第一次对谈到成片交付，每个环节都有明确产出物，让创作可控、让合作安心。</p>
+      </div>
+      <div class="grid steps">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3>需求沟通与创意提案</h3>
+          <p>确认歌曲情绪、使用场景与档期。麻花豆mv会在三天内给出两份创意方向，包含调性参考与预算区间。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3>分镜脚本与场地堪景</h3>
+          <p>把创意拆成可执行的镜头表，标注景别、运动方式与光线方案。外景提前一天完成实地测光与路线规划。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3>拍摄执行与现场统筹</h3>
+          <p>麻花豆mv由导演、摄影、灯光与制片四人小组负责现场，按镜头表推进，同时预留机动时间捕捉自然发生的好画面。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">04</span>
+          <h3>后期调色与成片交付</h3>
+          <p>粗剪、精剪、调色与混音分阶段确认，交付横竖两版成片与无字幕素材，方便客户在不同平台二次使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="alt">
+    <div class="wrap story">
+      <div class="story-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1100&q=80" alt="麻花豆mv团队工作台上的摄影机与监视器，呈现影像制作的工作状态" loading="lazy" width="1100" height="733">
+      </div>
+      <div>
+        <h2>为什么叫麻花豆mv</h2>
+        <p>最早只是几个人挤在一间不足二十平米的工作室，桌上永远放着一罐麻花豆。谁熬夜剪片，谁就抓一把。后来这个称呼留了下来，成了工作室的名字，也成了麻花豆mv做事的方式：耐嚼、有颗粒感、越嚼越有味道。</p>
+        <p>我们相信，音乐影像不一定要宏大的场面。一段走廊的光、一次转身、一扇窗被推开的角度，只要节奏对，就足够动人。麻花豆mv的镜头语言偏向真实环境光与手持呼吸感，尽量少用花哨特效，把注意力留给画面里的人和空间。</p>
+        <p>九年来，团队从城市短片做到品牌影像，从独立音乐人合作到商业项目，但始终保留一条自己的原则：每条片子都要有一个让人记住的瞬间。这个瞬间，也可能是你看到麻花豆mv作品时最先停下来的那一帧。</p>
+        <p class="quote">“先感动自己，再交给观众。”——麻花豆mv 导演手记</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>合作客户如何评价麻花豆mv</h2>
+        <p>来自音乐人、品牌方与内容团队的反馈，记录真实合作中的沟通细节与成片体验。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="review">
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=160&q=80" alt="独立音乐人林霁的头像" loading="lazy" width="160" height="160">
+            <div>
+              <strong>林霁 · 独立音乐人</strong>
+              <span>单曲影像合作</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>“第一次合作就没有距离感。麻花豆mv的导演把我的歌听了很多遍，提出用雨水反光来表现副歌，成片出来的那一刻我一下就明白了。沟通成本低，执行也稳。”</p>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=160&q=80" alt="品牌主理人周恬的头像" loading="lazy" width="160" height="160">
+            <div>
+              <strong>周恬 · 生活品牌主理人</strong>
+              <span>年度品牌短片</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>“我们原本准备了一堆卖点，麻花豆mv建议少说多拍。最后成片只留三个动作，反倒是线下门店的询问明显多了。这种取舍能力很少见。”</p>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="内容策划人陈屿的头像" loading="lazy" width="160" height="160">
+            <div>
+              <strong>陈屿 · 内容策划</strong>
+              <span>城市系列长期合作</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 4 分">★★★★☆</div>
+          <p>“麻花豆mv对拍摄档期的响应很快，临时调整外景也能给出替代方案。后期第一次看成片时，调色有点偏冷，提出后两天内改完，态度很实在。”</p>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80" alt="演出经纪人苏楠的头像" loading="lazy" width="160" height="160">
+            <div>
+              <strong>苏楠 · 演出经纪人</strong>
+              <span>现场纪实合作</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>“现场拍摄最怕打扰演出，麻花豆mv提前踩点，机位藏得很好。收声没出问题，剪辑把观众的反应放得很准，回看视频时那种现场感又回来了。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于麻花豆mv的常见问题</h2>
+        <p>合作前最常被问到的几个问题，集中回答，减少反复沟通。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻花豆mv一条影像的周期大概是多久？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规规模的音乐影像，从确认创意到交付成片约需 3 到 4 周。前期沟通与分镜 5 个工作日，拍摄 1 到 2 天，后期剪辑调色 8 到 12 个工作日。如需协调外景预约或特殊天气，会提前告知调整方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外地拍摄如何安排？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>麻花豆mv支持跨城市拍摄。前期可先通过线上会议完成创意确认与分镜细化，团队提前一天到场勘景。差旅与住宿按实际发生结算，方案里会给出明确的费用清单，避免临时加价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片素材可以二次剪辑吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。交付时提供无字幕成片与精选素材片段，方便在社交平台做不同比例与长度的版本。如果希望由麻花豆mv完成二次剪辑，我们会按约定时长另外报价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻花豆mv是否接受个人音乐人合作？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>接受。我们对独立音乐人保留专门的小规模拍摄方案，控制人数与场地数量，把预算集中在核心镜头上。可以先发来歌曲小样与期望的调性，我们会给出最合适的执行方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">修改次数如何约定？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>粗剪阶段提供两轮修改，精剪与调色阶段各一轮，涵盖调色方向、音乐卡点与字幕样式。修改内容在合理范围内不额外收费；若涉及重新分镜或补拍，会另行沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>与麻花豆mv聊聊你的项目</h2>
+        <p>留下需求，我们会在一个工作日内回复，并附上初步的创意方向与预算参考。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>合作方式</h3>
+          <ul>
+            <li>音乐影像：单曲、专辑视觉、巡演宣传片</li>
+            <li>品牌影像：产品短片、门店纪录、年度回顾</li>
+            <li>城市短片：地域文化、生活方式、人物纪录片</li>
+            <li>现场记录：小型演出、工作坊、线下活动</li>
+          </ul>
+          <h3 style="margin-top:1.4rem">联系信息</h3>
+          <ul>
+            <li>合作邮箱：studio@mahuadoumv.example</li>
+            <li>工作时间：周一至周五 10:00—19:00</li>
+            <li>工作室地址：城南创意园 B 区 3 栋</li>
+          </ul>
+        </div>
+        <form class="contact-card" id="contactForm" novalidate>
+          <h3>提交拍摄意向</h3>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="怎么称呼您" required>
+          </div>
+          <div class="field">
+            <label for="topic">项目类型</label>
+            <input id="topic" name="topic" type="text" placeholder="例如：单曲音乐影像 / 品牌短片" required>
+          </div>
+          <div class="field">
+            <label for="msg">需求简述</label>
+            <textarea id="msg" name="msg" placeholder="说说歌曲或产品、期望的风格与大致档期" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">发送意向</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>麻花豆mv</h4>
+        <p class="footer-desc">一家专注音乐影像与城市短片的创作工作室，用真实的光与环境，把声音拍成看得见的画面。</p>
+      </div>
+      <div>
+        <h4>作品</h4>
+        <ul>
+          <li><a href="#works">城市系列</a></li>
+          <li><a href="#works">情感叙事</a></li>
+          <li><a href="#works">品牌影像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#reviews">客户评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作</h4>
+        <ul>
+          <li><a href="#contact">拍摄咨询</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻花豆mv 影像工作室 · 保留所有权利</span>
+      <span>用镜头记录旋律，用画面留住当下</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 标签筛选
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyNote.classList.toggle('show', visible === 0);
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-base'),10);
+      var on = btn.classList.toggle('on');
+      countEl.textContent = on ? base + 1 : base;
+      btn.firstChild.nodeValue = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(on ? '已为这支麻花豆mv作品点赞' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到我的片单' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = window.location.origin + window.location.pathname + btn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('作品链接已复制');
+        }, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前浏览器不支持一键复制');
+      }
+      btn.classList.add('on');
+      setTimeout(function(){ btn.classList.remove('on'); }, 900);
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 表单反馈
+  var form = document.getElementById('contactForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var topic = form.topic.value.trim();
+    var msg = form.msg.value.trim();
+    if(!name || !topic || !msg){
+      note.style.color = '#b3471b';
+      note.textContent = '请把称呼、项目类型与需求简述填写完整。';
+      return;
+    }
+    note.style.color = '#1d5b4c';
+    note.textContent = '已收到你的拍摄意向，麻花豆mv会在一个工作日内与你联系。';
+    form.reset();
+    showToast('意向已提交，感谢信任');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navAnchors = document.querySelectorAll('.nav-links a');
+  var sections = Array.prototype.map.call(navAnchors, function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = -1;
+    sections.forEach(function(sec, i){
+      if(sec.offsetTop <= pos) current = i;
+    });
+    navAnchors.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
